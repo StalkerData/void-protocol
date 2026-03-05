@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+package-lock.json
+*package-lock.json
+
+# Archivos de compilación y empaquetado
+out/
+*.vsix
+
+# Logs y sistemas
+.DS_Store
+Thumbs.db
+*.log
+
+# Configuración local de VS Code (opcional, recomendado ignorar)
+.vscode/

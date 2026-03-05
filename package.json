@@ -1,0 +1,101 @@
+{
+  "name": "void-protocol",
+  "displayName": "Void Protocol",
+  "description": "Tactical Interface Suite. S.T.A.L.K.E.R. inspired, high-fidelity, and ergonomic themes for long coding sessions.",
+  "version": "1.0.0",
+  "publisher": "StalkerData",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#181A1B",
+    "theme": "dark"
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "stalker",
+    "void",
+    "python",
+    "contrast",
+    "neon",
+    "ergonomic"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Void: Zone Shadow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Zone Shadow.json"
+      },
+      {
+        "label": "Void: Zone Anomaly",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Zone Anomaly.json"
+      },
+      {
+        "label": "Void: Silence Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Silence Dark.json"
+      },
+      {
+        "label": "Void: Silence Dark Styled",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Silence Dark Styled.json"
+      },
+      {
+        "label": "Void: Silence Deep",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Silence Deep.json"
+      },
+      {
+        "label": "Void: Silence Deep Styled",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Silence Deep Styled.json"
+      },
+      {
+        "label": "Void: Silence Abyss",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Silence Abyss.json"
+      },
+      {
+        "label": "Void: Silence Abyss Styled",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Silence Abyss Styled.json"
+      },
+      {
+        "label": "Void: Emission",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Emission.json"
+      },
+      {
+        "label": "Void: Emission Styled",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Emission Styled.json"
+      },
+      {
+        "label": "Void: Radiation",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Radiation.json"
+      },
+      {
+        "label": "Void: Radiation Styled",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Radiation Styled.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StalkerData/void-protocol.git"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/StalkerData/void-protocol/issues"
+  },
+  "homepage": "https://github.com/StalkerData/void-protocol#readme"
+}
