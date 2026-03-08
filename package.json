@@ -18,6 +18,7 @@
   "keywords": [
     "theme",
     "dark",
+    "light",
     "stalker",
     "void",
     "python",
@@ -38,24 +39,14 @@
         "path": "./themes/Zone Anomaly.json"
       },
       {
-        "label": "Void: Silence Dark",
+        "label": "Void: Zone Overdrive",
         "uiTheme": "vs-dark",
-        "path": "./themes/Silence Dark.json"
+        "path": "./themes/Zone Overdrive.json"
       },
       {
-        "label": "Void: Silence Dark Styled",
+        "label": "Void: Zone Meltdown",
         "uiTheme": "vs-dark",
-        "path": "./themes/Silence Dark Styled.json"
-      },
-      {
-        "label": "Void: Silence Deep",
-        "uiTheme": "vs-dark",
-        "path": "./themes/Silence Deep.json"
-      },
-      {
-        "label": "Void: Silence Deep Styled",
-        "uiTheme": "vs-dark",
-        "path": "./themes/Silence Deep Styled.json"
+        "path": "./themes/Zone Meltdown.json"
       },
       {
         "label": "Void: Silence Abyss",
@@ -88,23 +79,13 @@
         "path": "./themes/Radiation Styled.json"
       },
       {
-        "label": "Void: Zone Meltdown",
-        "uiTheme": "vs-dark",
-        "path": "./themes/Zone Meltdown.json"
-      },
-      {
-        "label": "Void: Zone Overdrive",
-        "uiTheme": "vs-dark",
-        "path": "./themes/Zone Overdrive.json"
-      },
-      {
         "label": "Void: Ash",
-        "uiTheme": "vs-dark",
+        "uiTheme": "vs",
         "path": "./themes/Ash.json"
       },
       {
         "label": "Void: Ash Styled",
-        "uiTheme": "vs-dark",
+        "uiTheme": "vs",
         "path": "./themes/Ash Styled.json"
       }
     ]

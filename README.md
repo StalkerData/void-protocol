@@ -8,7 +8,7 @@ Void Protocol is a comprehensive collection of high-performance themes designed 
 
 ## 📡 The Protocol Manifest (Theme Families)
 
-This extension is not just a random pack; it is organized into four distinct visual families, each serving a specific purpose and lighting condition. Most themes come in two variants: **Plain** (No font styles, pure color) and **Styled** (Italics, bolds, and underlines for semantic depth).
+This extension is not just a random pack; it is organized into five distinct visual families, each serving a specific purpose and lighting condition. Most themes come in two variants: **Plain** (No font styles, pure color) and **Styled** (Italics, bolds, and underlines for semantic depth).
 
 ### ☢️ 1. Zone Family (S.T.A.L.K.E.R. Inspired)
 *Original design inspired by the atmosphere of "Shadow of Chernobyl".*
@@ -17,30 +17,39 @@ This extension is not just a random pack; it is organized into four distinct vis
 *   **Themes:**
     *   `Zone Shadow`: Brutalist, flat, distraction-free.
     *   `Zone Anomaly`: Rich text styles for deep immersion.
+    *   `Zone Overdrive`: High saturation, darker background (`#101213`), and acid green accents for maximum energy.
+    *   `Zone Meltdown`: The styled version of Overdrive.
 
-### 🌑 2. Silence Family (Easy Eyes)
-*Evolved from the "Adonis" architecture.*
-*   **Concept:** Deep space and soft nebulas. Low contrast backgrounds with pastel neon syntax to reduce eye strain during night shifts.
+### 🌫️ 2. Ash Family (Industrial Light)
+*Designed for high ambient light environments.*
+*   **Concept:** Nuclear winter, wet concrete, and old machinery.
+*   **Palette:** Cold Concrete Grey background (`#C0C4C8`) with dark petroleum, oxidized orange, and dried blood accents.
 *   **Themes:**
-    *   `Silence Dark` / `Styled`: The balanced standard.
-    *   `Silence Deep` / `Styled`: Darker, higher contrast.
-    *   `Silence Abyss` / `Styled`: A cold, deep blue void background.
+    *   `Ash`: Clean, mid-tone light theme.
+    *   `Ash Styled`: Semantic depth with bold structures and italicized contexts.
 
-### 💥 3. Emission Family (High Fidelity)
+### 🌑 3. Silence Family (Abyss)
+*Evolved from the "Adonis" architecture.*
+*   **Concept:** Deep space and soft nebulas. A cold, deep blue void background designed for maximum eye comfort during night shifts.
+*   **Themes:**
+    *   `Silence Abyss`: The standard deep blue experience.
+    *   `Silence Abyss Styled`: Enhanced with semantic font styles.
+
+### 💥 4. Emission Family (High Fidelity)
 *A 9-color evolution of the classic Adonis palette.*
 *   **Concept:** Psychic energy explosion. A richer color spectrum that differentiates between Classes, Types, Properties, and Variables with surgical precision.
 *   **Themes:**
     *   `Emission`: Pure color logic.
     *   `Emission Styled`: Full semantic hierarchy with font styles.
 
-### ⚠️ 4. Radiation Family (High Contrast)
+### ⚠️ 5. Radiation Family (High Contrast)
 *Restoration of the "Julia / Monokai Vibrant" legacy.*
 *   **Concept:** Maximum visibility. Sharp, vibrant colors (Neon Green, Hot Pink) on a dark background. Perfect for bright rooms or projectors.
 *   **Themes:**
     *   `Radiation`: The classic vibrant look, modernized for Python/Julia.
     *   `Radiation Styled`: Enhanced with modern semantic font styles.
 
-## 📸 Visuals With Theme Shadow 
+## 📸 Visuals With Theme Shadow
 
 | Anomaly Theme | Shadow Theme |
 | :---: | :---: |
@@ -56,12 +65,12 @@ To get the full "Void Protocol" experience, especially with the **Styled** varia
     "textMateRules": []
 }
 ```
----
+
 ## ⚖️ Credits & Attribution
 
 **Void Protocol** is a mix of original designs and heavily modernized forks of open-source projects. We believe in giving credit where it is due.
 
-*   **The Zone Family** is an original creation by the Void Protocol team.
+*   **The Zone & Ash Families** are original creations by the Void Protocol team.
 *   **The Silence & Emission Families** are evolved forks based on the **Adonis Theme** by [Saeed Nazari](https://marketplace.visualstudio.com/items?itemName=saeed-nazari.adonis-theme).
 *   **The Radiation Family** is an evolved fork based on **Julia Color Themes** by [Cameron Bieganek](https://github.com/CameronBieganek/julia-color-themes).
 
@@ -72,4 +81,5 @@ This project is licensed under the **MIT License**.
 *   Original Adonis Theme: MIT License.
 *   Original Julia Color Themes: MIT License.
 *   Void Protocol modifications and new themes: MIT License.
+
 ---
