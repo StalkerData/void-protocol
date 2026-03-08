@@ -86,6 +86,26 @@
         "label": "Void: Radiation Styled",
         "uiTheme": "vs-dark",
         "path": "./themes/Radiation Styled.json"
+      },
+      {
+        "label": "Void: Zone Meltdown",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Zone Meltdown.json"
+      },
+      {
+        "label": "Void: Zone Overdrive",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Zone Overdrive.json"
+      },
+      {
+        "label": "Void: Ash",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Ash.json"
+      },
+      {
+        "label": "Void: Ash Styled",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Ash Styled.json"
       }
     ]
   },
